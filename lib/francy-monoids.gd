@@ -5,7 +5,7 @@
 #! Draws the graph of factorizations associated to f: a complete graph 
 #! whose vertices are the elements of f. Edges are labelled with
 #! distances between nodes they join. Kruskal algorithm is used to 
-#! draw in red a spannin tree with minimal distances. Thus the catenary
+#! draw in red a spanning tree with minimal distances. Thus the catenary
 #! degree is reached in the edges of the tree.
 DeclareOperation("DrawFactorizationGraph",[IsRectangularTable]);
 
